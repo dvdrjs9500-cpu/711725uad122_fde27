@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-31T03:55:47Z",
+  "generated_at": "2026-12-31T03:56:40Z",
   "installation_id": "528f1266-7892-4d21-9c74-835c13afceee",
   "integrity_flags": [],
-  "log_head_hash": "492395776550fcccd59b5f4b32fef710aa257eaea4998224c0d6ebaa2444e3b6",
-  "log_head_seq": 69,
-  "previous_commit": "02b8e4f50c9f599b36bb375469005f054c2e0f70",
-  "previous_snapshot_hash": "12e08ec7c7db8e709b27a5eec347a31941c31465fd309f78f8dda2adde67aa46",
+  "log_head_hash": "fec80e2eb294ac983590d97d3c210acfe905549152dedf708d9eef0759426366",
+  "log_head_seq": 70,
+  "previous_commit": "e547d8f8da0bf93508a3813fb7a8737ce2d9bb42",
+  "previous_snapshot_hash": "45a623f3956914af595d6e035ffd527865065371cdb7ef349366c51c3708e916",
   "sealed_count": 10,
   "sealed_head_sha256": "db707439f6fd1b80e48c9662ca32ffd7e8566a78b2d35ead0f155db74f608884",
-  "snapshot_id": "2d832738-9503-48b6-9019-659e9d6c726c",
+  "snapshot_id": "f9021360-aa90-45d6-8ac5-d267f18d95a6",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -355,9 +355,12 @@
           },
           {
             "activity_id": "d3-fix-reset",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "d3-print-rooms",
@@ -441,7 +444,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 4,
+        "activities_passed": 5,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d03-loops"
@@ -3033,7 +3036,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 149
+    "xp_total": 155
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3048,6 +3051,7 @@
     "work/d02-decisions/d2-gate-program.py.age",
     "work/d02-decisions/d2-repair-cost.py.age",
     "work/d02-decisions/d2-room-check.py.age",
+    "work/d03-loops/d3-fix-reset.py.age",
     "work/d03-loops/d3-print-rooms.py.age"
   ]
 }
