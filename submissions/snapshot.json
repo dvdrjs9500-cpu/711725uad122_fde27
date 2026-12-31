@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-31T04:41:26Z",
+  "generated_at": "2026-12-31T05:06:49Z",
   "installation_id": "528f1266-7892-4d21-9c74-835c13afceee",
   "integrity_flags": [],
-  "log_head_hash": "c2d64d4a8d00d00a6b217a8d609a3a84234fe60a24dea5f0258f7ae47cd1c8c4",
-  "log_head_seq": 73,
-  "previous_commit": "1d1a5a742682f61f779a68d71784bd60f1b90547",
-  "previous_snapshot_hash": "d97d2e30a9e30ad000c3bfd550bd98734eeffdacaef5908a52554d2e3fe39689",
+  "log_head_hash": "37f2fb88df3d4d0b381a562a5331a8c17a341072e70491fc1565bb0951c1422d",
+  "log_head_seq": 74,
+  "previous_commit": "14c773c003bd7211643dadc13e7fab72e297853f",
+  "previous_snapshot_hash": "faf42e57b589ba7ba77109a3f9fca2cb7858c06de7a57837965f46dd851f53bf",
   "sealed_count": 10,
   "sealed_head_sha256": "db707439f6fd1b80e48c9662ca32ffd7e8566a78b2d35ead0f155db74f608884",
-  "snapshot_id": "abcf36d9-a6e4-4c9f-8d4a-a00100cef29c",
+  "snapshot_id": "247198f9-bb59-430a-b974-b0e3b7a64b77",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -439,9 +439,12 @@
           },
           {
             "activity_id": "d3-water-report",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d3-why-loop",
@@ -453,7 +456,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 8,
+        "activities_passed": 9,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d03-loops"
@@ -3045,7 +3048,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 167
+    "xp_total": 173
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3063,6 +3066,7 @@
     "work/d03-loops/d3-count-urgent.py.age",
     "work/d03-loops/d3-fix-endless.py.age",
     "work/d03-loops/d3-fix-reset.py.age",
-    "work/d03-loops/d3-print-rooms.py.age"
+    "work/d03-loops/d3-print-rooms.py.age",
+    "work/d03-loops/d3-water-report.py.age"
   ]
 }
