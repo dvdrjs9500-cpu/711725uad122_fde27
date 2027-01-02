@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-02T06:28:28Z",
+  "generated_at": "2027-01-02T07:11:54Z",
   "installation_id": "528f1266-7892-4d21-9c74-835c13afceee",
   "integrity_flags": [],
-  "log_head_hash": "0efdec60fc086bc200743696bb66951eaed0cc7866f624a067f883f1504ece46",
-  "log_head_seq": 117,
-  "previous_commit": "e44843cabae562ab9ed4b88e269fedf9f0cc626c",
-  "previous_snapshot_hash": "5c79bb12fdc9c40bdc1324c56922657ef8d0d26879889dbb084d1134e970a388",
+  "log_head_hash": "496a466a0089ad14dcb04f9806137deeb67bd9721f416f9ab1f2f4a5075b47cd",
+  "log_head_seq": 119,
+  "previous_commit": "61e10f2c4a176f89da1d3468a4341d10f9412e50",
+  "previous_snapshot_hash": "d82aaccb246b771525149446d8b75739caa4aa1d9925ab34cc7c0dc3e1a58e82",
   "sealed_count": 12,
   "sealed_head_sha256": "288fe0c5130a2ef983ee50f6c1733c71c106c848e1a7da2fe41fa529c6608ef4",
-  "snapshot_id": "b549df29-ba8f-4e23-b1ff-0710ed6ba198",
+  "snapshot_id": "b3a859d6-8eb4-4b2e-8760-208c7b80e112",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -614,9 +614,12 @@
         "activities": [
           {
             "activity_id": "d5-choose-shape",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 2,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "d5-count-by-status",
@@ -715,7 +718,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d05-lists-and-git"
@@ -3087,7 +3090,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 250
+    "xp_total": 255
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
