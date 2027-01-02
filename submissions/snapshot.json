@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-02T08:22:21Z",
+  "generated_at": "2027-01-02T08:23:23Z",
   "installation_id": "528f1266-7892-4d21-9c74-835c13afceee",
   "integrity_flags": [],
-  "log_head_hash": "223c24e2ee495aa83b9804cbce10edb39ba25d2e325c7336e2eecc3356a3b2f6",
-  "log_head_seq": 130,
-  "previous_commit": "64009711af03b4e500af81cc25f904c6a1d98e05",
-  "previous_snapshot_hash": "9d6d60cd273507c2483ebc5aaa0bf9c6a15e1c220c29ba70c90c0a8126d1191f",
+  "log_head_hash": "382bac0867d681eae837371b51b3459ff7a1a80c0b3e908bd04d6e0898913e49",
+  "log_head_seq": 131,
+  "previous_commit": "ce0cd7a280b58aaaa7053adec0a364b71c33c066",
+  "previous_snapshot_hash": "6a8d00025cf1b2cb52dcc5c9f910b8c035cb6fe150dd8836cdc7e4f650008a35",
   "sealed_count": 12,
   "sealed_head_sha256": "288fe0c5130a2ef983ee50f6c1733c71c106c848e1a7da2fe41fa529c6608ef4",
-  "snapshot_id": "fffb23ef-9118-4ffb-a2fd-387d2f41303b",
+  "snapshot_id": "c8492381-63bf-47cb-998e-6ed6f3405f2b",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -659,9 +659,12 @@
           },
           {
             "activity_id": "d5-fix-shared-list",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d5-list-steps",
@@ -742,7 +745,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d05-lists-and-git"
@@ -3114,7 +3117,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 303
+    "xp_total": 308
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3144,6 +3147,7 @@
     "work/d05-lists-and-git/d5-count-by-status.py.age",
     "work/d05-lists-and-git/d5-filter-hostel.py.age",
     "work/d05-lists-and-git/d5-fix-keyerror.py.age",
+    "work/d05-lists-and-git/d5-fix-shared-list.py.age",
     "work/d05-lists-and-git/d5-longest-wait.py.age"
   ]
 }
